@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 280" width="100%" height="100%">
+  <defs>
+    <linearGradient id="panelBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090D16"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="radarFill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.28"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: 'SF Mono', 'Fira Code', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; }
+      @keyframes pulseDot {
+        0%, 100% { r: 3.5; opacity: 1; }
+        50% { r: 5; opacity: 0.65; }
+      }
+      .vdot { animation: pulseDot 2.4s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <!-- Left Panel: Capability Radar -->
+  <rect x="0.5" y="0.5" width="359" height="279" rx="16" fill="url(#panelBg)" stroke="#1E293B"/>
+  <text x="24" y="30" fill="#38BDF8" font-size="10.5" font-weight="700" letter-spacing="1.2" class="mono">CAPABILITY RADAR</text>
+  <text x="336" y="30" text-anchor="end" fill="#64748B" font-size="10" class="mono">6-AXIS MATRIX</text>
+
+  <!-- Concentric Hexagons centered at (180, 154), R=80, 54, 28 -->
+  <!-- R=80: (180,74) (249.3,114) (249.3,194) (180,234) (110.7,194) (110.7,114) -->
+  <polygon points="180,74 249.3,114 249.3,194 180,234 110.7,194 110.7,114" fill="none" stroke="#1E293B" stroke-width="1"/>
+  <polygon points="180,100 226.8,127 226.8,181 180,208 133.2,181 133.2,127" fill="none" stroke="#1E293B" stroke-width="1"/>
+  <polygon points="180,126 204.2,140 204.2,168 180,182 155.8,168 155.8,140" fill="none" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- Spokes -->
+  <line x1="180" y1="74" x2="180" y2="234" stroke="#1E293B" stroke-width="1"/>
+  <line x1="249.3" y1="114" x2="110.7" y2="194" stroke="#1E293B" stroke-width="1"/>
+  <line x1="249.3" y1="194" x2="110.7" y2="114" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- Skill Polygon: Top(0.95)=76, TR(0.92)=73.6, BR(0.90)=72, Bot(0.86)=68.8, BL(0.82)=65.6, TL(0.80)=64 -->
+  <!-- Points:
+       Top: (180, 78)
+       TR: (180 + 73.6*0.866, 154 - 73.6*0.5) = (243.7, 117.2)
+       BR: (180 + 72*0.866, 154 + 72*0.5) = (242.4, 190)
+       Bot: (180, 222.8)
+       BL: (180 - 65.6*0.866, 154 + 65.6*0.5) = (123.2, 186.8)
+       TL: (180 - 64*0.866, 154 - 64*0.5) = (124.6, 122)
+  -->
+  <polygon points="180,78 243.7,117.2 242.4,190 180,222.8 123.2,186.8 124.6,122" fill="url(#radarFill)" stroke="#38BDF8" stroke-width="2"/>
+
+  <!-- Vertex Dots -->
+  <circle class="vdot" cx="180" cy="78" r="3.5" fill="#38BDF8"/>
+  <circle class="vdot" cx="243.7" cy="117.2" r="3.5" fill="#818CF8"/>
+  <circle class="vdot" cx="242.4" cy="190" r="3.5" fill="#34D399"/>
+  <circle class="vdot" cx="180" cy="222.8" r="3.5" fill="#38BDF8"/>
+  <circle class="vdot" cx="123.2" cy="186.8" r="3.5" fill="#A78BFA"/>
+  <circle class="vdot" cx="124.6" cy="122" r="3.5" fill="#FBBF24"/>
+
+  <!-- Axis Labels -->
+  <text x="180" y="61" text-anchor="middle" fill="#E2E8F0" font-size="11" font-weight="600" class="mono">AI Agents</text>
+  <text x="260" y="113" text-anchor="start" fill="#E2E8F0" font-size="11" font-weight="600" class="mono">Hybrid RAG</text>
+  <text x="260" y="198" text-anchor="start" fill="#E2E8F0" font-size="11" font-weight="600" class="mono">Full-Stack</text>
+  <text x="180" y="254" text-anchor="middle" fill="#E2E8F0" font-size="11" font-weight="600" class="mono">Backend &amp; DB</text>
+  <text x="100" y="198" text-anchor="end" fill="#E2E8F0" font-size="11" font-weight="600" class="mono">Mini-Apps</text>
+  <text x="100" y="113" text-anchor="end" fill="#E2E8F0" font-size="11" font-weight="600" class="mono">Desktop UI</text>
+
+  <!-- Right Panel: Bento Matrix -->
+  <rect x="378.5" y="0.5" width="471" height="279" rx="16" fill="url(#panelBg)" stroke="#1E293B"/>
+  <text x="402" y="30" fill="#A78BFA" font-size="10.5" font-weight="700" letter-spacing="1.2" class="mono">ENGINEERING BENTO</text>
+  <text x="826" y="30" text-anchor="end" fill="#64748B" font-size="10" class="mono">VERIFIED HIGHLIGHTS</text>
+
+  <!-- Bento Card 1 -->
+  <rect x="400" y="48" width="206" height="98" rx="12" fill="#0B1120" stroke="#1E293B"/>
+  <rect x="400" y="48" width="4" height="98" rx="2" fill="#38BDF8"/>
+  <text x="418" y="72" fill="#38BDF8" font-size="10" font-weight="700" class="mono">01 · ENTERPRISE RAG</text>
+  <text x="418" y="96" fill="#F8FAFC" font-size="14" font-weight="700" class="sans">FAISS + FTS5 + Milvus</text>
+  <text x="418" y="116" fill="#94A3B8" font-size="10.5" class="mono">Multi-format docs, hybrid</text>
+  <text x="418" y="131" fill="#94A3B8" font-size="10.5" class="mono">search &amp; page citations</text>
+
+  <!-- Bento Card 2 -->
+  <rect x="622" y="48" width="206" height="98" rx="12" fill="#0B1120" stroke="#1E293B"/>
+  <rect x="622" y="48" width="4" height="98" rx="2" fill="#8B5CF6"/>
+  <text x="640" y="72" fill="#C4B5FD" font-size="10" font-weight="700" class="mono">02 · MULTI-END SYSTEMS</text>
+  <text x="640" y="96" fill="#F8FAFC" font-size="14" font-weight="700" class="sans">Web · Mini-App · SaaS</text>
+  <text x="640" y="116" fill="#94A3B8" font-size="10.5" class="mono">React, Vue 3, uni-app &amp;</text>
+  <text x="640" y="131" fill="#94A3B8" font-size="10.5" class="mono">9-service cloud backends</text>
+
+  <!-- Bento Card 3 -->
+  <rect x="400" y="160" width="206" height="98" rx="12" fill="#0B1120" stroke="#1E293B"/>
+  <rect x="400" y="160" width="4" height="98" rx="2" fill="#10B981"/>
+  <text x="418" y="184" fill="#6EE7B7" font-size="10" font-weight="700" class="mono">03 · AGENTIC WORKFLOWS</text>
+  <text x="418" y="208" fill="#F8FAFC" font-size="14" font-weight="700" class="sans">LangGraph &amp; Skills</text>
+  <text x="418" y="228" fill="#94A3B8" font-size="10.5" class="mono">Stateful tutor agents &amp;</text>
+  <text x="418" y="243" fill="#94A3B8" font-size="10.5" class="mono">depth-first Codex skills</text>
+
+  <!-- Bento Card 4 -->
+  <rect x="622" y="160" width="206" height="98" rx="12" fill="#0B1120" stroke="#1E293B"/>
+  <rect x="622" y="160" width="4" height="98" rx="2" fill="#F59E0B"/>
+  <text x="640" y="184" fill="#FCD34D" font-size="10" font-weight="700" class="mono">04 · CREATIVE DESKTOP</text>
+  <text x="640" y="208" fill="#F8FAFC" font-size="14" font-weight="700" class="sans">C# .NET Pixel Pets</text>
+  <text x="640" y="228" fill="#94A3B8" font-size="10.5" class="mono">Audio peak sync, cursor</text>
+  <text x="640" y="243" fill="#94A3B8" font-size="10.5" class="mono">gaze &amp; custom pixel skins</text>
+</svg>
